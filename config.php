@@ -2,8 +2,8 @@
 
 session_start();
 
-$host = "mysqldb"; /* Host name */
-$user = "root"; /* User */
+$host = "mysqldb1.coh8qssew2ql.us-east-1.rds.amazonaws.com"; /* Host name */
+$user = "admin"; /* User */
 $password = "admin123"; /* Password */
 $dbname = "customers"; /* Database name */
 
